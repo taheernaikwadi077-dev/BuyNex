@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form id="Myform" >
+        <label >Name</label><br>
+        <input type="text" id="name" placeholder="Enter Your Name">
+        <br>
+        <label> Email</label><br>
+          <input type="text" id="email" placeholder="Enter Your Name">
+        <br>
+        <label >Phone</label><br>
+          <input type="number" id="phone" placeholder="Enter Your Name">
+        <br>
+        <button type="submit">submit</button>
+    </form>
+    <p id="error" style="color: rgb(255, 68, 68);"></p>
+    <p id="sucess" style="color: rgb(79, 142, 145);"></p>
+    <script>
+        document.getElementById("myform").addEventListener("submit",function(event){
+            
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let phone = document.getElementById("phone").value;
+
+            let error = document.getElementById("error");
+            let sucess = document.getElementById("sucess");
+
+            error.textContent=""
+            sucess.textContent=""
+
+            if(name ===""){
+                error.textContent="Enter Your Valid Name"
+                
+            }
+            else if(!email.includes("@") || !email.includes(",")){
+                error.textContent="Enter Your Valid Email"
+            }
+            else if(phone.length != 10){
+                error.textContent="Enter Your Phone Number"
+            }
+            else{
+                sucess.textContent="Sucessfully Submited"
+
+            }
+             
+        })
+    </script>
+</body>
+</html>

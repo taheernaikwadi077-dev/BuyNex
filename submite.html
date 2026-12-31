@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myform">
+        <input type="text" id="username" placeholder="Enter Your Name">
+        <button type="submit">Submit</button>
+    </form>
+    <h3 id="result"></h3>
+    <script>
+        document.getElementById("myform").addEventListener("submit", function(event){
+            event.preventDefault();
+            let name = document.getElementById("username").value;
+            document.getElementById("result").textContent="Wel Come" + name
+        })
+    </script>
+</body>
+</html>

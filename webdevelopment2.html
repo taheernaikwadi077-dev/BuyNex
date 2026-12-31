@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <style>
+* { 
+     box-sizing: border-box; 
+     margin: 0; 
+     padding: 0; 
+     font-family: system-ui, sans-serif;
+     }
+ body { 
+    background: #0f172a; 
+    color: #f8fafc; 
+    line-height: 1.5; 
+}
+    
+nav { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 1rem; 
+    background: #1e293b;
+ }
+nav a { 
+    color: #38bdf8; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+.hero { 
+    text-align: center; 
+    padding: 3rem 1.25rem; 
+}
+.btn { 
+    display: inline-block; 
+    margin-top: 1rem; 
+    padding: 0.75rem 1.5rem; 
+    background: #38bdf8; 
+    color: #0f172a; 
+    border-radius: 6px; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+.cards { 
+    display: grid;
+    gap: 1rem; 
+    padding: 1rem; 
+    max-width: 900px; 
+    margin: auto; 
+}
+.card { 
+    background: #1e293b; 
+    padding: 1.25rem; 
+    border-radius: 8px;
+ }
+ .img{
+    border-radius: 50px;
+ }
+ .font{
+    font-style: italic;
+    text-decoration: underline;
+ }
+  
+  </style>
+</head>
+<body>
+    <nav>
+        <a href="#"></a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section class="hero">
+        <h1 class="font">BuyNexx</h1>
+        <p>usually a sign of hardware damage to the OLED/LCD panel or a loose display connector</p>
+        <a href="#features" class="btn">Get Started</a>
+    </section>
+
+    <section class="cards" id="features">
+        <div class="card"><h3>Fast</h3><p>Loads instantly on mobile data</p></div>
+        <div class="card"><h3>Responsive</h3><p>Adapts to phones and desktops</p></div>
+        <div class="card"><h3>Simple</h3><p>Dry out moisture safely</p></div>
+    </section>
